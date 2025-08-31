@@ -1,7 +1,7 @@
 let form = document.getElementById("form");
         let profile = document.getElementById("profile");
         let getUser = async (userName) => {
-          let response = await fetch(`http://api.weatherapi.com/v1/current.json?key=8060f298a97c40c498942850243011&q=${userName}&aqi=no`);
+          let response = await fetch(`https://api.weatherapi.com/v1/current.json?key=8060f298a97c40c498942850243011&q=${userName}&aqi=no`);
           return await response.json();
         };
         
