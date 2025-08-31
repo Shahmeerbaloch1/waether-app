@@ -1,0 +1,58 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width:100%;
+    height:100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+video{
+    width:100%;
+    height:100%;
+    z-index:-1;
+    position: absolute;
+    object-fit: cover;
+}
+.form{
+    width:250px;
+    margin-bottom:10px;
+    border-radius:10px;
+}
+.form input{
+    width:100%;
+    padding:10px;
+    border-radius:10px;
+    outline: none;
+    border: none;
+    background:transparent;
+    backdrop-filter:blur(20px);
+    background:rgba(0, 0, 0, 0.229);
+    border:5px solid rgba(0, 0, 0, 0.361);
+}
+.form input::placeholder{
+    color:snow;
+    font-weight:600;
+}
+
+.profile{
+    width: 250px;
+    height: 350px;
+    border:5px solid rgba(255, 250, 250, 0.409);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 30px;
+    border-radius:20px;
+    color:snow;
+    font-weight:900;
+    background-image: linear-gradient(rgba(0,0,0,0.498), rgba(0,0,0,0.498)), url('../pic/highway-4961094_1280.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
